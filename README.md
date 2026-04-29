@@ -57,21 +57,15 @@ npm run data:build
 npm run data:validate
 ```
 
-## GitHub Pages Deployment
+## Deployment
 
-This repo can be deployed to GitHub Pages from the generated `gh-pages` branch:
+This app is currently intended for a standalone deployment URL rather than the account-level GitHub Pages custom domain.
 
-- Source branch: `gh-pages`
-- Source path: `/`
-- Build command before publishing: `npm run build`
+- Current live URL: `https://dist-mak2frhnb-diegoasuarez02-3007s-projects.vercel.app`
+- Build command: `npm run build`
+- Build output: `dist`
 
-Expected public URL format:
-
-`https://IXSUAREZ.github.io/grassa-gramma-food/`
-
-Because this is a project Pages site, `vite.config.ts` uses:
-
-`base: "/grassa-gramma-food/"`
+The Vite base path is `/` so the built app works from a normal root deployment.
 
 ## Source Assumptions And Permissions
 

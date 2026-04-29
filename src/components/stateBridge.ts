@@ -56,7 +56,7 @@ function getModeFromLesson(lessonId: string, moduleIds: string[], questionIndex:
   return SERVICE_MODE_SEQUENCE[sequenceIndex];
 }
 
-function deriveMasteryByModule(
+export function deriveMasteryByModule(
   items: TrainingItem[],
   state: ProgressState,
 ): Record<string, number> {
@@ -64,12 +64,8 @@ function deriveMasteryByModule(
 
   for (const item of items) {
     const progress = state.items[item.id];
-    if (!progress) {
-      continue;
-    }
-
     const bucket = grouped[item.module] ?? { total: 0, count: 0 };
-    bucket.total += progress.mastery;
+    bucket.total += progress?.mastery ?? 0;
     bucket.count += 1;
     grouped[item.module] = bucket;
   }
