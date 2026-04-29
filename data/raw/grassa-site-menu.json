@@ -1,0 +1,354 @@
+{
+  "source": "https://www.grassagramma.com/menus-authentic-italian-food",
+  "scrapedAt": "2026-04-29T02:45:34.276Z",
+  "pdfUrl": "https://www.grassagramma.com/_files/ugd/211029_cd5030748fcf4edd9b8ab16ae024687d.pdf",
+  "sections": [
+    {
+      "section": "House Cocktails",
+      "items": [
+        {
+          "name": "Hello Cello",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Campari, Luxardo Limoncello, Blood Orange, Black Pepper",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Soletta",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Fiorente Elderflower Liqueur, Fig, Rosemary, Prosecco",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "True Manhattan",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "True Story Rye, Amaro Camatti, Torino Rosso, Orange Bitters",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Matusalem Foster",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Matusalem Gran Riserva, Banana, Vanilla, Spiced Sugar Rim",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Chao Sporco",
+          "description": "Veritas Vodka Italiano, Cafe de Olla, House Chai, Cardamom Bitters",
+          "priceText": null
+        },
+        {
+          "name": "Centurion",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Gran Centenario Anejo, Domaine Canton, Caramel",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Old Grandad Old Fashioned",
+          "description": "Old Grand Dad, Vincenzi Amaretto, Ratafia Ciliegie, Orange Bitters",
+          "priceText": null
+        },
+        {
+          "name": "Basilico",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Elena Penna Sicilian Gin, Lime, Simple Syrup, Basil",
+          "description": null,
+          "priceText": null
+        }
+      ]
+    },
+    {
+      "section": "Appetizers",
+      "items": [
+        {
+          "name": "Crab Arancini",
+          "description": "Classic Italian Arancini stuffed with Maryland Blue Lump Crab cover with House Made Lemon Aioli",
+          "priceText": null
+        },
+        {
+          "name": "Fritto di Mare",
+          "description": "Crisp, Hand-Battered Jumbo Gulf Shrimp and Calamari, Pickled Peppers; Lemon Aioli, House Pomodoro Sauce",
+          "priceText": null
+        },
+        {
+          "name": "Saute Mussels",
+          "description": "Prince Edward Island Mussels, Butter, White Wine, Parsley; Grilled BaguetteI.",
+          "priceText": null
+        },
+        {
+          "name": "Suppli",
+          "description": "Classic Roman Supplì stuffed with Risotto Bolognese Sauce with Mozzarella and Basil Heart",
+          "priceText": null
+        },
+        {
+          "name": "Polenta & Meatballs",
+          "description": "Creamy Polenta, Mozzarella, Shaved Parmigiano, House-made Meatball Topped; House Pomodoro Sauce",
+          "priceText": null
+        },
+        {
+          "name": "Carpaccio",
+          "description": "Thinly-sliced, Grade A4 American Wagyu, Olive Oil, Maldon Salt, Arugula, Radicchio, Dijon Aioli, Crispy Capers; Grilled Baguette",
+          "priceText": null
+        }
+      ]
+    },
+    {
+      "section": "Wood Fired Starters",
+      "items": [
+        {
+          "name": "Artichoke Dip",
+          "description": "Wood-Fired Artichoke Hearts & Parmesan Roasted artichoke hearts, caramelized shallot, melted parmesan, smoky and savory, Italian comfort.",
+          "priceText": null
+        },
+        {
+          "name": "Calzone Goloso",
+          "description": "Prosciutto Cotto, Fresh Mozzarella, Pepperoni, Sausage, Ricotta",
+          "priceText": null
+        },
+        {
+          "name": "Fig & Pig Pizza",
+          "description": "Fresh Mozzarella, Brie, Guanciale, House-made Mission Fig Jam, Caramelized Onion, Fresh Arugula",
+          "priceText": null
+        },
+        {
+          "name": "Quattro Formaggi Pizza",
+          "description": "Fresh Mozzarella, Gorgonzola, Fontina, Asiago Romano",
+          "priceText": null
+        },
+        {
+          "name": "Regina Margherita Pizza",
+          "description": "San Marzano Tomato Sauce, Fresh Burrata, Fresh Basil",
+          "priceText": null
+        },
+        {
+          "name": "Diavola Pizza",
+          "description": "San Marzano Tomato Sauce, Fresh Mozzarella, Spicy Soppressata Salami",
+          "priceText": null
+        }
+      ]
+    },
+    {
+      "section": "Fresh Salads",
+      "items": [
+        {
+          "name": "Italian Chopped Salad",
+          "description": "Lettuce Mix, Radicchio, Pepperoni, Fresh Mozzarella, Red Onion, Pickled Peppers, Castelvetrano Olives, Garlic Crouton, House Italian Dressing",
+          "priceText": null
+        },
+        {
+          "name": "Peach Caprese",
+          "description": "Arugula Tossed in Olive Oil, Sliced Mozzarella, Peaches, Heirloom Tomatoes, Peach Vinaigrette, White Balsamic Reduction, Topped with Smoked Black Pepper",
+          "priceText": null
+        }
+      ]
+    },
+    {
+      "section": "Signature Entrees",
+      "items": [
+        {
+          "name": "Market Price - Weekly Fish Special",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Verlasso Salmon",
+          "description": "Maryland Blue Lump Crab Risotto, Sun-dried Tomato, Grilled Asparagus; Lemon Caper Cream Sauce",
+          "priceText": null
+        },
+        {
+          "name": "Chicken Francaise",
+          "description": "Flour-Dredged, Egg-Dipped, Seared Chicken Breast, Creamy Herbed Angel Hair, Roasted Haricot Vert, Topped with a Sage Velouté and Fried Capers",
+          "priceText": null
+        },
+        {
+          "name": "Grade A4 American Wagyu Filet",
+          "description": "Grade A4 American Wagyu Filet flambéed with Creamy Bourbon Pepper-green Sauce, Garlic Mashed Potatoes, Grilled Asparagus, Veal Demi-Glace, Maldon Salt and Chive Butter",
+          "priceText": null
+        },
+        {
+          "name": "Veal Parmigiana",
+          "description": "Panko-Encrusted Veal Scallopini, Hand-made Spaghetti, House Vodka Sauce",
+          "priceText": null
+        }
+      ]
+    },
+    {
+      "section": "Pasta Dishes",
+      "items": [
+        {
+          "name": "Pesto Primavera",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Gnocchi, Seasonal Vegetables, Signature Genova Creamy Pesto",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Baked Seafood Scampi",
+          "description": "Maine Sea Scallop, Gulf Shrimp, Maryland Blue Lump Crab, Maine Lobster, Salmon, A Handful of Hand-made Rigatoni, Seafood Cream, Focaccia Breadcrumb",
+          "priceText": null
+        },
+        {
+          "name": "Pasta alla Carbonara",
+          "description": "Hand-made Spaghetti Pasta, Crispy Guanciale, Pecorino Romano, Black Pepper, Egg Yolk",
+          "priceText": null
+        },
+        {
+          "name": "Mushroom Trifolata",
+          "description": "Hand-made Mafalde, Velvety Garlic Cream, Wild Mushroom Blend, Asparagus, Peas; Black Truffle Oil",
+          "priceText": null
+        },
+        {
+          "name": "Cacio e Pepe",
+          "description": "Your choice of SAUSAGE, CHICKEN or WILD MUSHROOMS Hand-made Rigatoni, Pecorino Romano, Cracked Black Pepper, Beurre Monté Butter",
+          "priceText": null
+        },
+        {
+          "name": "Spaghetti & Meatballs",
+          "description": "Hand-made Spaghetti, House Pomodoro Sauce, our Famous Traditional Beef Meatballs, Shaved Parmesan",
+          "priceText": null
+        },
+        {
+          "name": "Ragù alla Bolognese",
+          "description": "Hand-made Orecchiette, Ricotta Nest, Slow-Stewed San Marzano Tomatoes, Red Wine, Local Ground Beef, Pecorino Romano; Olive Oil & Parsley",
+          "priceText": null
+        },
+        {
+          "name": "Lasagna",
+          "description": "Hand-made Egg Pasta Sheets, Beef Ragù, House Pomodoro, Béchamel, House-made Ricotta Cheese, Savory Herbs, Fontina & Manchego Cheese Blend",
+          "priceText": null
+        }
+      ]
+    },
+    {
+      "section": "Sharable Sides",
+      "items": [
+        {
+          "name": "Brussels Sprouts",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Pickled Shallots, Saba Vinegar",
+          "description": "Grilled Asparagus",
+          "priceText": null
+        },
+        {
+          "name": "Shaved Parmigiano, Saba Balsamic Reduction",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Sautéed Broccoli",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Garlic, Chili Flake, Olive Oil",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Crispy Tuscan Potatoes",
+          "description": "Fresh Herbs, Pecorino Romano Cheese, Red Pepper Remoulade",
+          "priceText": null
+        },
+        {
+          "name": "Sautéed Spinach",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Garlic, Shallot, Olive Oil",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Crab Risotto",
+          "description": null,
+          "priceText": null
+        },
+        {
+          "name": "Blue Jumbo Lump Crab, Sun-dried Tomato, Asparagus",
+          "description": null,
+          "priceText": null
+        }
+      ]
+    }
+  ],
+  "imageUrls": [
+    "https://static.wixstatic.com/media/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg",
+    "https://static.wixstatic.com/media/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg",
+    "https://static.wixstatic.com/media/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg",
+    "https://static.wixstatic.com/media/211029_aef2d4181f724b6083f478eee69ac9a4~mv2.png/v1/fill/w_1080,h_1080,al_c/211029_aef2d4181f724b6083f478eee69ac9a4~mv2.png",
+    "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/89b91bb840ecc7bf99a83af776a0b8d6f1cba670b03cc7579e1fd6e5/media/menus_side_image.7077f229.jpeg",
+    "https://static.wixstatic.com/media/211029_501376a469b14e948a9e46112c1212da~mv2.jpg/v1/fill/w_123,h_134,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/211029_501376a469b14e948a9e46112c1212da~mv2.jpg",
+    "https://static.wixstatic.com/media/211029_25a7a23365334b0d824299e9f898c7dc%7Emv2.jpg",
+    "https://static.wixstatic.com/media/211029_b155c63dbfb0464c9dbb18cf7c990d6c~mv2.png"
+  ],
+  "downloadedImages": [
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg",
+      "localPath": "public/images/menu/01-211029-76ac4ae861ce445fb642980557136b9c-7emv2.jpg",
+      "bytes": 9711
+    },
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg",
+      "localPath": "public/images/menu/02-211029-76ac4ae861ce445fb642980557136b9c-7emv2.jpg",
+      "bytes": 1704
+    },
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/211029_76ac4ae861ce445fb642980557136b9c%7Emv2.jpg",
+      "localPath": "public/images/menu/03-211029-76ac4ae861ce445fb642980557136b9c-7emv2.jpg",
+      "bytes": 9143
+    },
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_aef2d4181f724b6083f478eee69ac9a4~mv2.png/v1/fill/w_1080,h_1080,al_c/211029_aef2d4181f724b6083f478eee69ac9a4~mv2.png",
+      "localPath": "public/images/menu/04-211029-aef2d4181f724b6083f478eee69ac9a4-mv2.png",
+      "bytes": 1210338
+    },
+    {
+      "sourceUrl": "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/89b91bb840ecc7bf99a83af776a0b8d6f1cba670b03cc7579e1fd6e5/media/menus_side_image.7077f229.jpeg",
+      "localPath": "public/images/menu/05-menus-side-image-7077f229.jpeg",
+      "bytes": 835921
+    },
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_501376a469b14e948a9e46112c1212da~mv2.jpg/v1/fill/w_123,h_134,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/211029_501376a469b14e948a9e46112c1212da~mv2.jpg",
+      "localPath": "public/images/menu/06-211029-501376a469b14e948a9e46112c1212da-mv2.jpg",
+      "bytes": 4794
+    },
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_25a7a23365334b0d824299e9f898c7dc%7Emv2.jpg",
+      "localPath": "public/images/menu/07-211029-25a7a23365334b0d824299e9f898c7dc-7emv2.jpg",
+      "bytes": 2903322
+    },
+    {
+      "sourceUrl": "https://static.wixstatic.com/media/211029_b155c63dbfb0464c9dbb18cf7c990d6c~mv2.png",
+      "localPath": "public/images/menu/08-211029-b155c63dbfb0464c9dbb18cf7c990d6c-mv2.png",
+      "bytes": 32953
+    }
+  ]
+}

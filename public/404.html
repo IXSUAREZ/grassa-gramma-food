@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var search = window.location.search || "";
+        var hash = window.location.hash || "";
+        var projectBase = "/grassa-gramma-food/";
+
+        if (path.indexOf(projectBase) !== 0) {
+          window.location.replace(projectBase);
+          return;
+        }
+
+        var route = path.slice(projectBase.length);
+        var redirectUrl = projectBase + "?p=/" + encodeURIComponent(route) + search + hash;
+        window.location.replace(redirectUrl);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,546 @@
+{
+  "sourcePage": "https://www.grassagramma.com/menus-authentic-italian-food",
+  "pdfUrl": "https://www.grassagramma.com/_files/ugd/211029_cd5030748fcf4edd9b8ab16ae024687d.pdf",
+  "scrapedAt": "2026-04-29T02:45:38.043Z",
+  "meta": {
+    "pages": 2,
+    "info": null,
+    "lineCount": 157,
+    "sectionCount": 32,
+    "pricedEntryCount": 53
+  },
+  "sections": [
+    "Gianfranco Vecchio",
+    "General Manager",
+    "Appetizers",
+    "Pomodoro Sauce",
+    "Salad",
+    "Parmigiano",
+    "Black Pepper",
+    "Salad Additions",
+    "GF - Gluten Free",
+    "Kevin Grangier",
+    "House cocktails",
+    "Herb Flatbread",
+    "Ricotta",
+    "Soppressata Salami",
+    "Wood-Fired Starters",
+    "Eric Zoeller",
+    "Assistant General Manager",
+    "Orange Bitters",
+    "Spiced Sugar Rim",
+    "Cardamom Bitters",
+    "Paolo Pastorino",
+    "Executive Chef",
+    "CATCH OF THE WEEK MKT",
+    "Weekly Fish Special",
+    "Lemon Caper Cream Sauce",
+    "Egg Yolk",
+    "Shaved Parmesan",
+    "Pasta",
+    "Saba Balsamic Reduction",
+    "PASTA ADDITIONS",
+    "Entrees",
+    "SHAREABLE SIDES"
+  ],
+  "pricedEntries": [
+    {
+      "section": "Appetizers",
+      "itemText": "CRAB ARANCINI (3) 24",
+      "itemName": "CRAB ARANCINI ( )",
+      "priceText": "3 / 24",
+      "prices": [
+        3,
+        24
+      ]
+    },
+    {
+      "section": "Appetizers",
+      "itemText": "FRITTO DI MARE 26",
+      "itemName": "FRITTO DI MARE",
+      "priceText": "26",
+      "prices": [
+        26
+      ]
+    },
+    {
+      "section": "Pomodoro Sauce",
+      "itemText": "SAUTÈ MUSSELS 24",
+      "itemName": "SAUTÈ MUSSELS",
+      "priceText": "24",
+      "prices": [
+        24
+      ]
+    },
+    {
+      "section": "Pomodoro Sauce",
+      "itemText": "SUPPLÌ (2) 20",
+      "itemName": "SUPPLÌ ( )",
+      "priceText": "2 / 20",
+      "prices": [
+        2,
+        20
+      ]
+    },
+    {
+      "section": "Pomodoro Sauce",
+      "itemText": "POLENTA & MEATBALLS (4) 20",
+      "itemName": "POLENTA & MEATBALLS ( )",
+      "priceText": "4 / 20",
+      "prices": [
+        4,
+        20
+      ]
+    },
+    {
+      "section": "Pomodoro Sauce",
+      "itemText": "CARPACCIO 26",
+      "itemName": "CARPACCIO",
+      "priceText": "26",
+      "prices": [
+        26
+      ]
+    },
+    {
+      "section": "Pomodoro Sauce",
+      "itemText": "Thinly-sliced, Grade A4 American Wagyu, Olive",
+      "itemName": "Thinly-sliced, Grade A American Wagyu, Olive",
+      "priceText": "4",
+      "prices": [
+        4
+      ]
+    },
+    {
+      "section": "Salad",
+      "itemText": "GRILLED ROMAINE CAESAR SALAD 14",
+      "itemName": "GRILLED ROMAINE CAESAR SALAD",
+      "priceText": "14",
+      "prices": [
+        14
+      ]
+    },
+    {
+      "section": "Parmigiano",
+      "itemText": "ITALIAN CHOPPED SALAD 14",
+      "itemName": "ITALIAN CHOPPED SALAD",
+      "priceText": "14",
+      "prices": [
+        14
+      ]
+    },
+    {
+      "section": "Parmigiano",
+      "itemText": "PEACH CAPRESE(GF) 16",
+      "itemName": "PEACH CAPRESE(GF)",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Salad Additions",
+      "itemText": "Grilled Gulf Shrimp (5) 16",
+      "itemName": "Grilled Gulf Shrimp ( )",
+      "priceText": "5 / 16",
+      "prices": [
+        5,
+        16
+      ]
+    },
+    {
+      "section": "Salad Additions",
+      "itemText": "4-oz. Verlasso Salmon 16",
+      "itemName": "-oz. Verlasso Salmon",
+      "priceText": "4 / 16",
+      "prices": [
+        4,
+        16
+      ]
+    },
+    {
+      "section": "Salad Additions",
+      "itemText": "6-oz. Grilled Chicken Breast 8 V - Vegetarian",
+      "itemName": "-oz. Grilled Chicken Breast V - Vegetarian",
+      "priceText": "6 / 8",
+      "prices": [
+        6,
+        8
+      ]
+    },
+    {
+      "section": "Kevin Grangier",
+      "itemText": "© 2025 Grassa Gramma, LLC.",
+      "itemName": "© Grassa Gramma, LLC.",
+      "priceText": "202 / 5",
+      "prices": [
+        202,
+        5
+      ]
+    },
+    {
+      "section": "House cocktails",
+      "itemText": "ARTICHOKE DIP (V) 14",
+      "itemName": "ARTICHOKE DIP (V)",
+      "priceText": "14",
+      "prices": [
+        14
+      ]
+    },
+    {
+      "section": "Herb Flatbread",
+      "itemText": "CALZONE GOLOSO 26",
+      "itemName": "CALZONE GOLOSO",
+      "priceText": "26",
+      "prices": [
+        26
+      ]
+    },
+    {
+      "section": "Ricotta",
+      "itemText": "FIG & PIG PIZZA 22",
+      "itemName": "FIG & PIG PIZZA",
+      "priceText": "22",
+      "prices": [
+        22
+      ]
+    },
+    {
+      "section": "Ricotta",
+      "itemText": "QUATTRO FORMAGGI PIZZA (V) 22",
+      "itemName": "QUATTRO FORMAGGI PIZZA (V)",
+      "priceText": "22",
+      "prices": [
+        22
+      ]
+    },
+    {
+      "section": "Ricotta",
+      "itemText": "REGINA MARGHERITA PIZZA (V) 18",
+      "itemName": "REGINA MARGHERITA PIZZA (V)",
+      "priceText": "18",
+      "prices": [
+        18
+      ]
+    },
+    {
+      "section": "Ricotta",
+      "itemText": "DIAVOLA PIZZA 20",
+      "itemName": "DIAVOLA PIZZA",
+      "priceText": "20",
+      "prices": [
+        20
+      ]
+    },
+    {
+      "section": "Assistant General Manager",
+      "itemText": "HELLO CELLO 16",
+      "itemName": "HELLO CELLO",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Assistant General Manager",
+      "itemText": "SOLETTA 16",
+      "itemName": "SOLETTA",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Assistant General Manager",
+      "itemText": "TRUE MANHATTAN 18",
+      "itemName": "TRUE MANHATTAN",
+      "priceText": "18",
+      "prices": [
+        18
+      ]
+    },
+    {
+      "section": "Orange Bitters",
+      "itemText": "MATUSALEM FOSTER 16",
+      "itemName": "MATUSALEM FOSTER",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Spiced Sugar Rim",
+      "itemText": "CHAO SPORCO 16",
+      "itemName": "CHAO SPORCO",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Cardamom Bitters",
+      "itemText": "CENTURION 18",
+      "itemName": "CENTURION",
+      "priceText": "18",
+      "prices": [
+        18
+      ]
+    },
+    {
+      "section": "Cardamom Bitters",
+      "itemText": "OLD GRAND DAD OLD FASHIONED 16",
+      "itemName": "OLD GRAND DAD OLD FASHIONED",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Cardamom Bitters",
+      "itemText": "BASILICO 16",
+      "itemName": "BASILICO",
+      "priceText": "16",
+      "prices": [
+        16
+      ]
+    },
+    {
+      "section": "Executive Chef",
+      "itemText": "012226.dinmen.v1",
+      "itemName": ".dinmen.v",
+      "priceText": "012 / 226 / 1",
+      "prices": [
+        12,
+        226,
+        1
+      ]
+    },
+    {
+      "section": "Executive Chef",
+      "itemText": "-- 1 of 2 --",
+      "itemName": "-- of --",
+      "priceText": "1 / 2",
+      "prices": [
+        1,
+        2
+      ]
+    },
+    {
+      "section": "Weekly Fish Special",
+      "itemText": "VERLASSO SALMON 44",
+      "itemName": "VERLASSO SALMON",
+      "priceText": "44",
+      "prices": [
+        44
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "CHICKEN FRANÇAISE 36",
+      "itemName": "CHICKEN FRANÇAISE",
+      "priceText": "36",
+      "prices": [
+        36
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "GRADE A4 AMERICAN WAGYU FILET “Al Pepe Verde” 90",
+      "itemName": "GRADE A AMERICAN WAGYU FILET “Al Pepe Verde”",
+      "priceText": "4 / 90",
+      "prices": [
+        4,
+        90
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "Grade A4 American Wagyu Filet flambéed with Creamy Bourbon Pepper-green Sauce,",
+      "itemName": "Grade A American Wagyu Filet flambéed with Creamy Bourbon Pepper-green Sauce,",
+      "priceText": "4",
+      "prices": [
+        4
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "VEAL PARMIGIANA 46",
+      "itemName": "VEAL PARMIGIANA",
+      "priceText": "46",
+      "prices": [
+        46
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "PESTO PRIMAVERA (V) 26",
+      "itemName": "PESTO PRIMAVERA (V)",
+      "priceText": "26",
+      "prices": [
+        26
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "BAKED SEAFOOD SCAMPI 54",
+      "itemName": "BAKED SEAFOOD SCAMPI",
+      "priceText": "54",
+      "prices": [
+        54
+      ]
+    },
+    {
+      "section": "Lemon Caper Cream Sauce",
+      "itemText": "PASTA ALLA CARBONARA 28",
+      "itemName": "PASTA ALLA CARBONARA",
+      "priceText": "28",
+      "prices": [
+        28
+      ]
+    },
+    {
+      "section": "Egg Yolk",
+      "itemText": "MUSHROOM TRIFOLATA (V) 30",
+      "itemName": "MUSHROOM TRIFOLATA (V)",
+      "priceText": "30",
+      "prices": [
+        30
+      ]
+    },
+    {
+      "section": "Egg Yolk",
+      "itemText": "CACIO E PEPE 26",
+      "itemName": "CACIO E PEPE",
+      "priceText": "26",
+      "prices": [
+        26
+      ]
+    },
+    {
+      "section": "Egg Yolk",
+      "itemText": "SPAGHETTI & MEATBALLS (3) 26",
+      "itemName": "SPAGHETTI & MEATBALLS ( )",
+      "priceText": "3 / 26",
+      "prices": [
+        3,
+        26
+      ]
+    },
+    {
+      "section": "Shaved Parmesan",
+      "itemText": "RAGÙ ALLA BOLOGNESE 28",
+      "itemName": "RAGÙ ALLA BOLOGNESE",
+      "priceText": "28",
+      "prices": [
+        28
+      ]
+    },
+    {
+      "section": "Shaved Parmesan",
+      "itemText": "LASAGNA 30",
+      "itemName": "LASAGNA",
+      "priceText": "30",
+      "prices": [
+        30
+      ]
+    },
+    {
+      "section": "Pasta",
+      "itemText": "GRILLED ASPARAGUS 10",
+      "itemName": "GRILLED ASPARAGUS",
+      "priceText": "10",
+      "prices": [
+        10
+      ]
+    },
+    {
+      "section": "Saba Balsamic Reduction",
+      "itemText": "BRUSSELS SPROUTS 12",
+      "itemName": "BRUSSELS SPROUTS",
+      "priceText": "12",
+      "prices": [
+        12
+      ]
+    },
+    {
+      "section": "Saba Balsamic Reduction",
+      "itemText": "Pickled Shallots, Saba Vinegar SAUTÉED SPINACH 10",
+      "itemName": "Pickled Shallots, Saba Vinegar SAUTÉED SPINACH",
+      "priceText": "10",
+      "prices": [
+        10
+      ]
+    },
+    {
+      "section": "Saba Balsamic Reduction",
+      "itemText": "CRISPY TUSCAN POTATOES 10",
+      "itemName": "CRISPY TUSCAN POTATOES",
+      "priceText": "10",
+      "prices": [
+        10
+      ]
+    },
+    {
+      "section": "PASTA ADDITIONS",
+      "itemText": "Grilled Shrimp (5) 16 U-12 Scallops (2) 26 4-oz Salmon 16 Grilled Italian sausage 12",
+      "itemName": "Grilled Shrimp ( ) U- Scallops ( ) -oz Salmon Grilled Italian sausage",
+      "priceText": "5 / 16 / 12 / 2 / 26 / 4 / 16 / 12",
+      "prices": [
+        5,
+        16,
+        12,
+        2,
+        26,
+        4,
+        16,
+        12
+      ]
+    },
+    {
+      "section": "Entrees",
+      "itemText": "CRAB RISOTTO 18",
+      "itemName": "CRAB RISOTTO",
+      "priceText": "18",
+      "prices": [
+        18
+      ]
+    },
+    {
+      "section": "Entrees",
+      "itemText": "SAUTÉED BROCCOLI 10",
+      "itemName": "SAUTÉED BROCCOLI",
+      "priceText": "10",
+      "prices": [
+        10
+      ]
+    },
+    {
+      "section": "SHAREABLE SIDES",
+      "itemText": "We apply a $10 fee for entrees that are split in the kitchen",
+      "itemName": "We apply a fee for entrees that are split in the kitchen",
+      "priceText": "$10",
+      "prices": [
+        10
+      ]
+    },
+    {
+      "section": "SHAREABLE SIDES",
+      "itemText": "6oz Lobster Tail 46",
+      "itemName": "oz Lobster Tail",
+      "priceText": "6 / 46",
+      "prices": [
+        6,
+        46
+      ]
+    },
+    {
+      "section": "SHAREABLE SIDES",
+      "itemText": "-- 2 of 2 --",
+      "itemName": "-- of --",
+      "priceText": "2 / 2",
+      "prices": [
+        2,
+        2
+      ]
+    }
+  ]
+}
